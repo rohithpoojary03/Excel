@@ -1,0 +1,76 @@
+MIN=	
+Returns the smallest value from a range of numbers.
+MAX=
+Returns the largest value from a range of numbers.
+SUM=	
+Adds all the numbers in a specified range.
+AVERAGE (AVG)=
+Calculates the arithmetic mean of a range of numbers.
+COUNT=	
+Counts the number of cells containing numeric values.
+UPPER=	
+Converts text into uppercase letters.
+LOWER=	
+Converts text into lowercase letters.
+POWER=	
+Raises a number to a specified power.
+MID=
+Extracts a specified number of characters from the middle of a text string.
+SQRT=	
+Returns the square root of a number.
+LEFT=	
+Extracts a specified number of characters from the beginning of a text string.
+RIGHT=	
+Extracts a specified number of characters from the end of a text string.
+TRIM=	
+Removes extra spaces from text, leaving single spaces between words.
+SUBSTITUTE=	
+Replaces specific text with new text within a string.
+CONCAT=	
+Combines text from multiple cells or strings into one text string.
+LEN (LENGTH)=	
+Returns the total number of characters in a text string, including spaces.
+PROPER=	
+Capitalizes the first letter of each word in a text string.
+COUNTIF=
+Counts the number of cells that meet a specific condition.
+IF=
+Checks whether a condition is TRUE or FALSE and returns different results accordingly.
+Nested IF=	
+Uses multiple IF functions inside one another to evaluate multiple conditions and return different results.
+COUNTIF=
+Counts the number of cells in a specified range that satisfy a given condition.
+SUMIF=
+Adds values in a specified range that meet a given condition.
+AVERAGEIF=	
+Calculates the average of values that meet a given condition.
+MINIFS=	
+Returns the smallest value among cells that meet one or more specified conditions.
+MAXIFS=
+Returns the largest value among cells that meet one or more specified conditions.
+SUMIFS=
+Adds values that meet multiple specified conditions.
+AVERAGEIFS=	
+Calculates the average of values that meet multiple specified conditions.
+COUNTIFS=	
+Counts the number of cells or rows that meet multiple specified conditions.
+TODAY=	
+Returns the current date without the time.
+DATE=	
+Creates a date using specified year, month, and day values.
+DAY=	
+Extracts the day of the month from a given date (1–31).
+MONTH=	
+Extracts the month number from a given date (1–12).
+YEAR=	
+Extracts the year from a given date.
+WEEKDAY=	
+Returns the day of the week as a number (1–7 or 0–6, depending on the return type).
+DAYS=	
+Calculates the number of days between two dates.
+NOW=	
+Returns the current date and time.
+VLOOKUP=
+Searches for a value in the first column of a table and returns a corresponding value from another column in the same row.
+XLOOKUP=
+Searches for a value in a specified range and returns the corresponding value from another range, supporting both vertical and horizontal lookups.
