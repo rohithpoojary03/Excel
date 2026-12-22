@@ -1,0 +1,12 @@
+create pivot table,
+how to select data,
+add rows and columns,
+subtotal view,
+tabular view,
+filters,
+adding column chart,
+bar chart,
+line chart,
+area chart,
+pie chart
+and create dashboard
